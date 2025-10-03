@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: config-server
+  cloud:
+    config:
+      server:
+        git:
+          uri: https://github.com/perla-nagarjuna-reddy/ecommerce-config-service
+          username: perla-nagarjuna-reddy
+          password: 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
+          default-label: main
+server:
+  port: 8888
+
